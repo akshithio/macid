@@ -34,6 +34,18 @@ export default function Home() {
           field, and you are in.
         </p>
 
+        <video
+          src="/demo.mp4"
+          poster="/demo.jpg"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          aria-label="A MacBook opening and unlocking with MacID"
+          className="mt-8 aspect-video w-full border border-rule bg-field object-cover"
+        />
+
         <div className="mt-8">
           <Download />
         </div>
