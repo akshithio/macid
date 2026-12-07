@@ -4,6 +4,7 @@ import { ScanMark } from "@/components/ScanMark";
 
 export const metadata: Metadata = {
   title: "Privacy / MacID",
+  alternates: { canonical: "/privacy" },
   description:
     "What MacID does with your face, your camera and your data. Recognition runs on device; nothing about your face leaves your Mac.",
 };
